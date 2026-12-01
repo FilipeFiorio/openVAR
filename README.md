@@ -91,10 +91,11 @@ Contribuições são bem-vindas! Para colaborar:
 3. Faça o commit: `git commit -m "Adiciona minha feature"`
 4. Envie para o seu fork: `git push origin minha-feature`
 5. Abra um Pull Request
+6. 
 ## Licença
  
-Este projeto ainda não possui uma licença definida. Adicione um arquivo `LICENSE` (por exemplo, MIT) para deixar claro como o código pode ser usado.
+Este projeto está licenciado sob a [Licença MIT](LICENSE).
  
 ## Autor
  
-Feito por [Filipe Fiorio](https://github.com/FilipeFiorio).
+Feito por [Filipe Fiorio](https://github.com/FilipeFiorio) e [Gustavo Mastelaro](https://github.com/gustavoMastelaro).
